@@ -3,6 +3,28 @@
 
   const projects = [
     {
+      id: "13",
+      slug: "concrete-pour-5000",
+      title_ar: "مشروع صب 5000 متر مكعب",
+      title_en: "5,000 Cubic Metre Concrete Project",
+      description_ar: "توريد وصب 5,000 متر مكعب من الخرسانة الجاهزة.",
+      description_en: "Supply and pouring of 5,000 cubic metres of ready-mix concrete.",
+      category: "commercial",
+      category_ar: "مشاريع خرسانية",
+      category_en: "Concrete Projects",
+      image: "https://i.ytimg.com/vi/ZcMT_wZPVRc/hqdefault.jpg",
+      poster: "https://i.ytimg.com/vi/ZcMT_wZPVRc/hqdefault.jpg",
+      video: "https://www.youtube.com/watch?v=ZcMT_wZPVRc",
+      metrics: [{ value: "5,000 م³", label_ar: "كمية الخرسانة", label_en: "Concrete Volume" }],
+      tags_ar: ["5,000 م³"],
+      tags_en: ["5,000 m³"],
+      related_projects: ["2", "4", "5"],
+      display_order: 12,
+      featured: true,
+      show_on_homepage: true,
+      status: "published"
+    },
+    {
       id: "2",
       slug: "burj-motayara-villa",
       title_ar: "مشروع شركة هزازي العقارية",
