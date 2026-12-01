@@ -675,7 +675,7 @@ function renderProjectFallbackImage(projectTitle, imagePath) {
 function renderProjectYouTubeEmbed(projectTitle, videoUrl, imagePath) {
   const embedUrl = buildYouTubeEmbedUrl(videoUrl, {
     autoplay: true,
-    mute: true,
+    mute: false,
     controls: true,
     loop: false,
   });
@@ -685,8 +685,7 @@ function renderProjectYouTubeEmbed(projectTitle, videoUrl, imagePath) {
     return;
   }
 
-  videoContainer.className =
-    "video-container video-container--ratio is-playing";
+  videoContainer.className = "video-container video-container--ratio";
   videoContainer.removeAttribute("style");
   videoContainer.innerHTML = `
     <iframe
@@ -700,12 +699,6 @@ function renderProjectYouTubeEmbed(projectTitle, videoUrl, imagePath) {
   `;
 
   const iframe = videoContainer.querySelector("iframe");
-  window.setTimeout(() => {
-    if (document.body.contains(iframe)) {
-      videoContainer.classList.add("is-playing");
-    }
-  }, 1800);
-
   iframe?.addEventListener(
     "load",
     () => {
