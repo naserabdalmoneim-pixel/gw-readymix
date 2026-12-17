@@ -1344,8 +1344,6 @@ function renderPartnersMarquee(items, lang) {
     marquee.appendChild(partnerNode);
   });
 
-  const partnersNote = document.getElementById("partners-note");
-  if (partnersNote) partnersNote.style.display = "none";
   return true;
 }
 
@@ -2303,10 +2301,6 @@ const translations = {
     mockProjectsTitle: "Similar Projects",
 
     partnersTitle: "Featured Development Partners",
-    partnersDesc:
-      "A clearer view of developers and contractors that relied on Golden Western across residential, education, and infrastructure work.",
-    partnersNote:
-      "Selected partner references presented as a trust section, not a moving banner, so logos and names stay easier to scan.",
     partner1: "Iqnaa Real Estate",
     partner2: "Afaq Real Estate Development",
     partner3: "Darco Development",
@@ -2616,10 +2610,6 @@ const translations = {
     mockProjectsTitle: "مشاريع مماثلة",
 
     partnersTitle: "شركاء التطوير والتنفيذ",
-    partnersDesc:
-      "عرض أوضح لجهات التطوير والمقاولين الذين اعتمدوا على الغربية الذهبية في مشاريع سكنية وتعليمية وبنية تحتية.",
-    partnersNote:
-      "نماذج مرجعية من شركاء التطوير والتنفيذ قُدمت هنا بشكل ثابت وواضح لسهولة قراءة الأسماء والشعارات.",
     partner1: "شركة إقناع العقارية",
     partner2: "شركة آفاق للتطوير العقاري",
     partner3: "داركو للتطوير",
@@ -3128,9 +3118,6 @@ function updateContent(lang) {
   }
 
   document.getElementById("partners-title").textContent = content.partnersTitle;
-  document.getElementById("partners-desc").textContent = content.partnersDesc;
-  const partnersNote = document.getElementById("partners-note");
-  if (partnersNote) partnersNote.textContent = content.partnersNote;
 
   const partnerIds = [
     "partner1",
