@@ -1065,7 +1065,6 @@ function createGallerySlider(sliderId, items, options = {}) {
                     </div>
                     <div class="gallery-slide-content">
                         <div class="gallery-number">${index + 1}</div>
-                        <div class="gallery-title">${item.title}</div>
                     </div>
                 `;
     track.appendChild(slide);
@@ -1204,11 +1203,7 @@ function setupGalleries(preferredLang) {
   const lang = preferredLang === "en" ? "en" : "ar";
   const certificatePrefix = lang === "en" ? "Certificate" : "شهادة";
   const approvalPrefix = lang === "en" ? "Approval" : "اعتماد";
-  const certificatesNote = document.getElementById("certificates-note");
-  const approvalsNote = document.getElementById("approvals-note");
 
-  if (certificatesNote) certificatesNote.style.display = "";
-  if (approvalsNote) approvalsNote.style.display = "";
 
   createGallerySlider(
     "certificates-slider",
@@ -1406,8 +1401,6 @@ function renderCertificatesFromApi(items, lang) {
   createGallerySlider("certificates-slider", galleryItems, {
     fallbackTitlePrefix: titlePrefix,
   });
-  const certificatesNote = document.getElementById("certificates-note");
-  if (certificatesNote) certificatesNote.style.display = "none";
   return true;
 }
 
@@ -1459,8 +1452,6 @@ function renderApprovalsFromApi(items, lang) {
     fullSize: { w: 1273, h: 1650 },
     thumbSize: { w: 1273, h: 1650 },
   });
-  const approvalsNote = document.getElementById("approvals-note");
-  if (approvalsNote) approvalsNote.style.display = "none";
   return true;
 }
 
@@ -2206,8 +2197,6 @@ const translations = {
     aboutMiniTitle3: "Field Readiness",
     aboutMiniDesc3:
       "Operational coordination before supply and during active pours.",
-    aboutNote:
-      "This overview reflects the plant's current operating scope and supply model.",
     aboutProfileBadge: "Company Profile",
     aboutProfileTitle: "Open the official company profile",
     aboutProfileText:
@@ -2260,8 +2249,6 @@ const translations = {
     projectsTitle: "Featured Projects",
     projectsDesc:
       "Selected ready-mix supply references across sports, housing, utilities, and education developments.",
-    projectsNote:
-      "Selected reference projects supplied across sports, residential, infrastructure, and education sectors.",
     projectsViewAll: "View all projects",
     projectsViewLess: "Show fewer projects",
     project2Tag1: "Concrete Raft",
@@ -2341,16 +2328,8 @@ const translations = {
     blogViewAll: "View All Articles",
 
     certificatesTitle: "Certifications",
-    certificatesDesc:
-      "Our accreditations that reflect our commitment to quality, safety, and sustainability",
-    certificatesNote:
-      "A reference set of quality, safety, calibration, and compliance certificates supporting plant and supply operations.",
 
     approvalsTitle: "Project Approvals",
-    approvalsDesc:
-      "Reference approval files that demonstrate technical readiness, supplier qualification, and documented supply acceptance for major projects",
-    approvalsNote:
-      "Reference approval files covering supplier prequalification, technical approvals, and project-side supply acceptance.",
 
     newsletterTitle: "Stay Updated",
     newsletterDesc:
@@ -2515,8 +2494,6 @@ const translations = {
     aboutMiniDesc2: "تخطيط المسارات وتوزيع الخلاطات لحماية توقيت الصب.",
     aboutMiniTitle3: "جاهزية ميدانية",
     aboutMiniDesc3: "تنسيق تشغيلي قبل التوريد وأثناء الصبات النشطة.",
-    aboutNote:
-      "تعكس هذه الواجهة نطاق التشغيل الحالي ونموذج التوريد المعتمد للمصنع.",
     aboutProfileBadge: "بروفايل الشركة",
     aboutProfileTitle: "استعرض الملف التعريفي الرسمي",
     aboutProfileText:
@@ -2569,8 +2546,6 @@ const translations = {
     projectsTitle: "مشاريع مميزة",
     projectsDesc:
       "مراجع توريد مختارة عبر قطاعات الرياضة والسكن والمرافق والتعليم.",
-    projectsNote:
-      "نماذج من مشاريع تم توريدها عبر قطاعات رياضية وسكنية وبنية تحتية وتعليمية.",
     projectsViewAll: "عرض جميع المشاريع",
     projectsViewLess: "عرض مشاريع أقل",
     project2Tag1: "لبشة خرسانية",
@@ -2651,16 +2626,8 @@ const translations = {
     blogViewAll: "عرض جميع المقالات",
 
     certificatesTitle: "الشهادات",
-    certificatesDesc:
-      "اعتماداتنا التي تعكس التزامنا بالجودة والسلامة والاستدامة",
-    certificatesNote:
-      "مجموعة مرجعية من شهادات الجودة والسلامة والمعايرة والامتثال الداعمة لتشغيل المصنع والتوريد.",
 
     approvalsTitle: "اعتمادات المشاريع",
-    approvalsDesc:
-      "ملفات اعتماد مرجعية توضح الجاهزية الفنية، تأهيل المورد، واعتمادات التوريد للمشاريع والاستشاريين",
-    approvalsNote:
-      "ملفات اعتماد مرجعية تشمل التأهيل الفني، اعتماد الخلطات، وجدولة التوريد وقبول المورد بالمشروع.",
 
     newsletterTitle: "اشترك في النشرة",
     newsletterDesc:
@@ -2981,8 +2948,6 @@ function updateContent(lang) {
   const aboutMiniDesc3 = document.getElementById("about-mini-desc3");
   if (aboutMiniTitle3) aboutMiniTitle3.textContent = content.aboutMiniTitle3;
   if (aboutMiniDesc3) aboutMiniDesc3.textContent = content.aboutMiniDesc3;
-  const aboutNote = document.getElementById("about-note");
-  if (aboutNote) aboutNote.textContent = content.aboutNote;
   const aboutProfileBadge = document.getElementById("about-profile-badge");
   if (aboutProfileBadge)
     aboutProfileBadge.textContent = content.aboutProfileBadge;
@@ -3043,8 +3008,6 @@ function updateContent(lang) {
   document.getElementById("projects-desc").textContent = content.projectsDesc;
   const projectsViewAllButton = document.getElementById("projects-view-all");
   if (projectsViewAllButton) projectsViewAllButton.textContent = content.projectsViewAll;
-  const projectsNote = document.getElementById("projects-note");
-  if (projectsNote) projectsNote.textContent = content.projectsNote;
 
   document.getElementById("project2-title").textContent = content.project2Title;
   document.getElementById("project2-desc").textContent = content.project2Desc;
@@ -3165,16 +3128,9 @@ function updateContent(lang) {
 
   document.getElementById("certificates-title").textContent =
     content.certificatesTitle;
-  document.getElementById("certificates-desc").textContent =
-    content.certificatesDesc;
-  const certificatesNote = document.getElementById("certificates-note");
-  if (certificatesNote) certificatesNote.textContent = content.certificatesNote;
 
   document.getElementById("approvals-title").textContent =
     content.approvalsTitle;
-  document.getElementById("approvals-desc").textContent = content.approvalsDesc;
-  const approvalsNote = document.getElementById("approvals-note");
-  if (approvalsNote) approvalsNote.textContent = content.approvalsNote;
 
   document.getElementById("newsletter-title").textContent =
     content.newsletterTitle;
