@@ -2717,12 +2717,11 @@ const translations = {
 
 Object.assign(translations.en, {
   heroBadge:
-    "Certified Ready-Mix Concrete Plant in Jeddah for Residential and Commercial Projects",
+    "Golden Western Ready-Mix Concrete",
   heroTitle: "Ready-Mix Concrete Plant in Jeddah",
-  heroSubtitle: "We build the foundation for future projects.",
-  heroSubtitle: "Controlled Supply and Reliable Quality for Saudi Projects",
+  heroSubtitle: "Quality Mixes. Dependable Supply.",
   heroDesc:
-    "Golden Western is a ready-mix concrete plant in Jeddah supplying contractors, developers, and infrastructure teams with specification-driven batching, disciplined dispatch, and dependable pour scheduling.",
+    "Ready-mix concrete for contractors and developers in Jeddah, with project-specific mixes and coordinated delivery and placement.",
   aboutDesc:
     "Golden Western is a ready-mix concrete plant in Jeddah serving residential, commercial, and infrastructure projects with controlled operations, in-house quality assurance, and dependable delivery capacity.",
   productsDesc:
@@ -2736,11 +2735,11 @@ Object.assign(translations.en, {
 });
 
 Object.assign(translations.ar, {
-  heroBadge: "مصنع خرسانة جاهزة معتمد في جدة للمشاريع السكنية والتجارية",
+  heroBadge: "الغربية الذهبية للخرسانة الجاهزة",
   heroTitle: "مصنع خرسانة جاهزة في جدة",
-  heroSubtitle: "نبني الأساس لمشاريع المستقبل",
+  heroSubtitle: "جودة في الخلط، دقة في التوريد",
   heroDesc:
-    "يوفر مصنع الغربية الذهبية للخرسانة الجاهزة في جدة حلول توريد للمقاولين والمطورين، مع خلطات مطابقة للمواصفات، وجدولة صب دقيقة، وخدمة تدعم مشاريع السكن والبنية التحتية والتطوير التجاري.",
+    "نوفر الخرسانة الجاهزة للمقاولين والمطورين في جدة، بخلطات حسب مواصفات المشروع وتنسيق دقيق للتوريد والصب.",
   aboutDesc:
     "الغربية الذهبية مصنع خرسانة جاهزة في جدة يخدم المشاريع السكنية والتجارية والبنية التحتية، مع تشغيل منضبط، ومختبر جودة داخلي، وقدرة توريد تناسب متطلبات المشاريع المتوسطة والكبيرة.",
   productsDesc:
@@ -2889,7 +2888,7 @@ function updateContent(lang) {
 
   document.getElementById("hero-badge").textContent = content.heroBadge;
   document.getElementById("hero-title").innerHTML =
-    `<span class="hero-title-main">${content.heroTitle}</span><br><span>${content.heroSubtitle}</span>`;
+    `<span class="hero-title-main">${content.heroTitle}</span> <span>${content.heroSubtitle}</span>`;
   document.getElementById("hero-subtitle").textContent = content.heroDesc;
   document.getElementById("explore-btn").textContent = content.exploreBtn;
   const contactBtn = document.getElementById("contact-btn");
